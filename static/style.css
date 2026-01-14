@@ -1,0 +1,27 @@
+body {
+    background-color: #f8f9fa;
+    color: #333;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+    max-width: 700px;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #e9ecef;
+    color: #333;
+}
+
+input[type="range"] {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+#status {
+    font-weight: bold;
+}
+
+#downloadLink {
+    text-decoration: none;
+}
